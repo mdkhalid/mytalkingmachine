@@ -8,7 +8,7 @@ export function ModelSelector() {
   }
 
   return (
-    <div className="border-t border-slate-200 px-5 py-3">
+    <div className="px-5 py-3">
       <p className="mb-2 text-xs font-medium uppercase tracking-wide text-slate-400">Models</p>
       {error && <p className="mb-2 text-xs text-red-500">{error}</p>}
       <ul className="flex flex-col gap-1">
