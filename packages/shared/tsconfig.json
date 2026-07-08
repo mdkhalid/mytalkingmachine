@@ -1,0 +1,7 @@
+{
+  "extends": "@voice-ai-friend/tsconfig/base.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": ["src"]
+}
